@@ -1,6 +1,6 @@
 import csv, os, sys, time
 
-DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')  # main.py may change it
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
 GRAFIK = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'grafik')
 
 
